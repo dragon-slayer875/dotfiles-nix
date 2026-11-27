@@ -9,6 +9,7 @@
     xournalpp
     rnote
     obsidian
+    localsend
     (
       let
         pname = "paper-desktop";
