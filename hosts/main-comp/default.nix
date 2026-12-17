@@ -66,6 +66,7 @@ in
   qt.enable = true;
 
   services = {
+    gnome.gnome-keyring.enable = true;
     logind = {
       settings.Login = {
         HandleLidSwitch = "ignore";
@@ -134,7 +135,10 @@ in
     flatpak.enable = true;
   };
 
-  security.rtkit.enable = true;
+  security = {
+    rtkit.enable = true;
+    polkit.enable = true;
+  };
 
   programs = {
     steam.enable = true;
