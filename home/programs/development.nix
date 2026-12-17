@@ -31,6 +31,7 @@
       prettier
 
       eslint
+      go-tools
 
       xclip
       cliphist
